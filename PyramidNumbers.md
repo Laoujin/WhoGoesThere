@@ -1,0 +1,34 @@
+# Pyramid numbers: Anvil (BackOffice)
+
+Measured 2026-12-05 on BackOffice `main` @ `4161fbbe`.
+
+## Tests per level
+
+| Level       | Suite                       | Tests | Kind                                             |
+|-------------|-----------------------------|------:|--------------------------------------------------|
+| E2E         | Playwright `frontend/e2e`   |     4 | Login, config and startup failure only           |
+| Integration | `Api.Tests`                 |   542 | WebApplicationFactory + Testcontainers Postgres  |
+| Integration | `Data.Tests`                |   103 | Testcontainers Postgres                          |
+| Integration | `Mcp.Tests`                 |    71 | Hosted MCP server                                |
+| Integration | `ImportTools.Tests`         |    20 | Testcontainers Postgres                          |
+| Unit        | `Application.Tests`         | 4,827 | 168 files use EF InMemory ("sociable" unit)      |
+| Unit        | `SharedKernel.Tests`        |     2 |                                                  |
+| Unit        | frontend vitest             | 3,243 | 1,119 suites                                     |
+| Unit        | extension `bun test`        |   149 |                                                  |
+| (none)      | `ArchUnit.Tests`            |     5 | Architecture rules, not a pyramid level          |
+
+| Level       | Backend + frontend | Backend only |
+|-------------|-------------------:|-------------:|
+| E2E         |                  4 |            4 |
+| Integration |                736 |          736 |
+| Unit        |              8,221 |        4,829 |
+
+Counts: `dotnet test <project> --list-tests`, `vitest run --reporter=json`, `bun test`.
+At measurement time 4 vitest tests and 1 extension test were failing.
+
+## Mutation run (pending)
+
+- Mutate: `backend/Itenium.BackOffice.Application/Matching` (1,771 LOC).
+- Covered by 71 `Application.Tests` files and 5 `Api.Tests` files.
+- Same mutants, two runs: `Application.Tests` only (unit), `Api.Tests` only (integration).
+- E2E kills 0 by construction: the 4 Playwright tests never reach Matching.
