@@ -14,19 +14,21 @@ Measured 2026-12-05 on BackOffice `main` @ `4161fbbe`.
 | Unit        | `Application.Tests`         | 4,827 | 168 files use EF InMemory ("sociable" unit)      |
 | Unit        | `SharedKernel.Tests`        |     2 |                                                  |
 | Unit        | frontend vitest             | 3,243 | 1,119 suites                                     |
-| Unit        | extension `bun test`        |   149 |                                                  |
+| Unit        | extension `bun test`        |   158 |                                                  |
 | (none)      | `ArchUnit.Tests`            |     5 | Architecture rules, not a pyramid level          |
 
 | Level       | Backend + frontend | Backend only |
 |-------------|-------------------:|-------------:|
 | E2E         |                  4 |            4 |
 | Integration |                736 |          736 |
-| Unit        |              8,221 |        4,829 |
+| Unit        |              8,230 |        4,829 |
 
 Counts: `dotnet test <project> --list-tests`, `vitest run --reporter=json`, `bun test`.
-At measurement time 4 vitest tests and 1 extension test were failing.
+All green after BackOffice `39da8904` and a fresh `bun install` in `frontend` and `extension`.
 
-## Mutation run (pending)
+## Mutation run
+
+Driver: `mutation/run.sh` (resumable per chunk); partial results: `python3 mutation/merge.py mutation/out`.
 
 - Mutate: `backend/Itenium.BackOffice.Application/Matching` (1,771 LOC).
 - Covered by 71 `Application.Tests` files and 5 `Api.Tests` files.
