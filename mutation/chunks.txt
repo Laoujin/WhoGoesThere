@@ -1,0 +1,10 @@
+# <chunk> <file>...  (files under backend/Itenium.BackOffice.Application/Matching)
+cli ClaudeCli.cs
+match-scorers ClaudeCliMatchScorer.cs ClaudeMatchScorer.cs
+mapper ClaudeCliCandidateJobScorer.cs MatchInputMapper.cs
+rejections RejectionDater.cs GetContactedJobsHandler.cs
+drafts SkillAssets.cs FixtureMatchScorer.cs CliDraftRun.cs
+job-scorers ClaudeCandidateJobScorer.cs ClientRejectionStatuses.cs MatchingOptions.cs
+pool ClientRejections.cs ClaudeCliDocumentMessage.cs MatchableJobs.cs CandidatePool.cs
+small IntakeScoreGate.cs JobBatches.cs ZohoProjection.cs AliasedMatchScorer.cs ScoringAliases.cs MatchJob.cs JobScoringFailure.cs FixtureCandidateJobScorer.cs LocationVerdicts.cs ClaudeCliLog.cs MatchCandidate.cs MatchStatusOptions.cs
+tiny AliasedCandidateJobScorer.cs CandidateJobScore.cs CandidateMatch.cs ClaudeCliCandidateJobScorerLog.cs ClaudeCliDocumentRunner.cs ClaudeCliRunner.cs ClaudeMatchScorerLog.cs CliFormat.cs ClientRejectionDto.cs ClientRejectionLookup.cs ClientRejectionRow.cs ContactedJobDto.cs ContactedJobsDto.cs GetContactedJobsLog.cs ICandidateJobScorer.cs IMatchScorer.cs LocationFit.cs MatchLanguages.cs MatchScorerKind.cs ProposalCliRunner.cs ToolAttemptSummary.cs
