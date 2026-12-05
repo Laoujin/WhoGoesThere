@@ -20,7 +20,7 @@ fonts:
 layout: title
 image: dog-arrives-sign.jpg
 heading: "Who Goes<br><em>There?</em>"
-subtitle: "Mutation testing <b>×</b> The Thing"
+subtitle: "Mutation Testing <b>×</b> The Thing"
 ---
 
 <!--
