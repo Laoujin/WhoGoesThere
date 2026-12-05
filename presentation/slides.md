@@ -19,7 +19,6 @@ fonts:
   provider: google
 layout: title
 image: dog-arrives-sign.jpg
-kicker: "lightning talk · mutation testing"
 heading: "Who Goes<br><em>There?</em>"
 subtitle: "Mutation testing <b>×</b> The Thing"
 ---
