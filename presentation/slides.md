@@ -18,6 +18,7 @@ fonts:
   weights: "400,500,600,700,800,900"
   provider: google
 layout: title
+image: dog-arrives-sign.jpg
 kicker: "lightning talk · mutation testing"
 heading: "Who Goes<br><em>There?</em>"
 subtitle: "Mutation testing <b>×</b> The Thing"
@@ -25,7 +26,6 @@ subtitle: "Mutation testing <b>×</b> The Thing"
 
 <!--
 [0:00 – 0:20] Don't introduce the topic yet. Let the snow fall for a beat, then go straight into the cold open.
-The outpost and dog are original artwork: a theme, not a recreation of the film.
 -->
 
 ---
