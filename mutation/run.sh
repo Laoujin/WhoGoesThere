@@ -17,6 +17,8 @@ levels=("$@")
 
 for level in "${levels[@]}"; do
   mkdir -p "$out/$level" "$tmp"
+  # Stryker.NET only mutates projects the test project references directly; Api.Tests reaches Application via Api.
+  dotnet add "$repo/backend/${test_project[$level]}" reference "$repo/backend/Itenium.BackOffice.Application/Itenium.BackOffice.Application.csproj" > /dev/null
   while read -r chunk files <&3; do
     [[ -z $chunk || $chunk == \#* ]] && continue
     [[ -f $out/$level/$chunk/reports/mutation-report.json ]] && continue
