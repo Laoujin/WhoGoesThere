@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from merge import merge_level, score, summarize
+from merge import html, merge_level, score, summarize
 
 
 def mutant(status):
@@ -48,6 +48,13 @@ class MergeTests(unittest.TestCase):
         self.assertEqual([m["status"] for m in merged["files"]["A.cs"]["mutants"]], ["Killed"])
         self.assertEqual([m["status"] for m in merged["files"]["B.cs"]["mutants"]], ["Survived", "Ignored"])
 
+    def test_drops_files_no_chunk_mutated(self):
+        write(self.root, "unit", "a", {"A.cs": ["Killed"], "Other.cs": ["Ignored", "CompileError"]})
+
+        merged, _ = merge_level(self.root / "unit")
+
+        self.assertEqual(list(merged["files"]), ["A.cs"])
+
     def test_summary_counts_timeouts_as_kills_and_excludes_ignored_and_compile_errors(self):
         merged = report({"A.cs": ["Killed", "Timeout", "Survived", "NoCoverage", "Ignored", "CompileError"]})
 
@@ -58,6 +65,14 @@ class MergeTests(unittest.TestCase):
 
     def test_score_of_nothing_is_none(self):
         self.assertIsNone(score({"killed": 0, "survived": 0, "no_coverage": 0}))
+
+    def test_html_embeds_the_merged_report(self):
+        merged = report({"A.cs": ["Killed"]})
+
+        page = html(merged)
+
+        self.assertIn("<mutation-test-report-app", page)
+        self.assertIn(json.dumps(merged), page)
 
 
 if __name__ == "__main__":
