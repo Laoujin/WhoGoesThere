@@ -51,21 +51,21 @@ title: "So… How does The Thing get in?"
 
 <div class="pr-slide" :class="{ opened: $clicks > 0 }">
   <h2 class="ask">So… How does The Thing get in?</h2>
-  <div v-click class="pr-card">
+  <div v-click="1" class="pr-card">
     <div class="pr-num">#4127 · <span class="pr-pill">Open</span></div>
     <h1>feat: mail composer</h1>
     <div class="pr-branch">agent/mail-composer → main</div>
-    <div v-click class="pr-stats row1">
+    <div v-click="2" class="pr-stats row1">
       <div class="pr-stat"><div class="v">+1,097</div><div class="k">lines of code</div></div>
       <div class="pr-stat"><div class="v">+1,386</div><div class="k">lines of tests</div></div>
       <div class="pr-stat"><div class="v">87</div><div class="k">new tests</div></div>
     </div>
     <div class="pr-stats row2">
-      <div v-click class="pr-stat"><div class="v green">97%</div><div class="k">coverage</div></div>
-      <div v-click class="pr-stat"><div class="v green">✓ all</div><div class="k">checks green</div></div>
+      <div v-click="3" class="pr-stat"><div class="v green">97%</div><div class="k">coverage</div></div>
+      <div v-click="4" class="pr-stat"><div class="v green">✓ all</div><div class="k">checks green</div></div>
     </div>
   </div>
-  <div v-click class="stamp-wrap"><div class="stamp">LGTM</div></div>
+  <div v-click="5" class="stamp-wrap"><div class="stamp">LGTM</div></div>
 </div>
 
 <!--
