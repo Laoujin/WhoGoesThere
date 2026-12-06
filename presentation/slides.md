@@ -28,6 +28,20 @@ subtitle: "Mutation Testing <b>×</b> The Thing"
 -->
 
 ---
+layout: zoom
+title: "That's not a good boy"
+image: dog-arrives-sign.jpg
+focus: "888px 585px"
+---
+
+<div v-click class="l1">That's not a good boy.</div>
+<div v-click class="l2">It's The Thing.</div>
+
+<!--
+Zoom in on the dog from the title photo. First line deadpan; second line lands with the red.
+-->
+
+---
 layout: viz
 kicker: "cold open"
 heading: "A pull request lands"
