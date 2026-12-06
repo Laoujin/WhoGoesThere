@@ -87,6 +87,16 @@ Pause on the first line before the click.
 -->
 
 ---
+layout: photo
+title: "So they tested the blood"
+image: blood-test.jpg
+cap: top
+---
+
+<div class="l1">Looking didn't work. So they tested the blood.</div>
+<div v-click class="l2">Our tests need a blood test too.</div>
+
+---
 layout: statement
 title: "The pyramid tells you what your tests cost . Mutation testin"
 ---
