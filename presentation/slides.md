@@ -56,8 +56,8 @@ title: "So… How does The Thing get in?"
     <h1>feat: mail composer</h1>
     <div class="pr-branch">agent/mail-composer → main</div>
     <div v-click class="pr-stats row1">
-      <div class="pr-stat"><div class="v green">+1,097</div><div class="k">lines of code</div></div>
-      <div class="pr-stat"><div class="v green">+1,386</div><div class="k">lines of tests</div></div>
+      <div class="pr-stat"><div class="v">+1,097</div><div class="k">lines of code</div></div>
+      <div class="pr-stat"><div class="v">+1,386</div><div class="k">lines of tests</div></div>
       <div class="pr-stat"><div class="v">87</div><div class="k">new tests</div></div>
     </div>
     <div class="pr-stats row2">
