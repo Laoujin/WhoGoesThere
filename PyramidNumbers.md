@@ -34,3 +34,14 @@ Driver: `mutation/run.sh` (resumable per chunk); partial results: `python3 mutat
 - Covered by 71 `Application.Tests` files and 5 `Api.Tests` files.
 - Same mutants, two runs: `Application.Tests` only (unit), `Api.Tests` only (integration).
 - E2E kills 0 by construction: the 4 Playwright tests never reach Matching.
+
+### Backend results: `Matching`, 411 mutants
+
+| Level       | Tests | Killed | Survived | No coverage | Score | Score on covered code |
+|-------------|------:|-------:|---------:|------------:|------:|----------------------:|
+| E2E         |     4 |      0 |        - |         411 |    0% |                     - |
+| Integration |   542 |     40 |       72 |         299 |  9.7% |                 35.7% |
+| Unit        | 4,827 |    241 |       84 |          86 | 58.6% |                 74.2% |
+
+Test counts are whole-project; the mutants cover `Matching` only, so kills per test are not comparable.
+Integration tests swap the Claude CLI and scorers for fakes, hence the no-coverage share.
