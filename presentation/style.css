@@ -101,6 +101,8 @@ a { color: var(--ice); }
 .statement .big { font-size: 84px; font-weight: 800; line-height: 1.08; letter-spacing: -.02em; max-width: 1400px; }
 .statement .big em { font-style: normal; color: var(--blood); }
 .statement .big i { font-style: normal; color: var(--ice); }
+.statement .big.ask { margin-top: 64px; }
+.statement .big .green { color: var(--pass); }
 .statement .small { font-size: 32px; color: var(--muted); margin-top: 34px; max-width: 1300px; line-height: 1.4; }
 .statement .small b { color: var(--ink); }
 .statement .step { transition: opacity .4s, transform .4s; }

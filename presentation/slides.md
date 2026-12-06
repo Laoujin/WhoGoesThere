@@ -76,6 +76,18 @@ Step through slowly and let the numbers land. Last click: the LGTM stamp, deadpa
 
 ---
 layout: statement
+title: "Nobody checked the dog"
+---
+
+<div class="big">Nobody checked the dog.<br>Nobody looked at the code.</div>
+<div v-click class="big ask">With <span class="green">97%</span> coverage, we should be fine, <em>right?</em></div>
+
+<!--
+Pause on the first line. The question is rhetorical: let the room answer it.
+-->
+
+---
+layout: statement
 title: "The pyramid tells you what your tests cost . Mutation testin"
 ---
 
