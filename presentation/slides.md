@@ -79,7 +79,7 @@ layout: statement
 title: "The dog looked fine, it was still The Thing"
 ---
 
-<div class="big">The dog looked fine, it was still The Thing</div>
+<div class="big">The dog looked fine,<br>it was still The Thing</div>
 <div v-click class="big ask">Nobody looked at the code,<br>we merely trusted the <span class="green">97% coverage</span></div>
 
 <!--
