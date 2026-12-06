@@ -80,7 +80,7 @@ title: "Nobody checked the dog"
 ---
 
 <div class="big">Nobody checked the dog.<br>Nobody looked at the code.</div>
-<div v-click class="big ask">with <span class="green">97%</span> coverage,<br>we should be fine, <em>right?</em></div>
+<div v-click class="big ask">With <span class="green">97%</span> coverage,<br>we should be fine, <em>right?</em></div>
 
 <!--
 Pause on the first line. The question is rhetorical: let the room answer it.
