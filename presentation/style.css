@@ -270,6 +270,6 @@ svg, pre, code { font-variant-ligatures: none; font-feature-settings: "liga" 0, 
 .t-pr .green { color: var(--pass); }
 .t-pr .pr-stats.row2 { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: fit-content; margin: 28px auto 0; }
 .t-pr .stamp-wrap { position: absolute; left: 0; right: 0; top: 330px; display: flex; justify-content: center; pointer-events: none; }
-.t-pr .stamp { font: 900 220px/1 var(--sans); letter-spacing: .04em; color: var(--pass); border: 16px solid var(--pass); border-radius: 28px; padding: 10px 50px; transform: rotate(-12deg); background: #07120ccc; box-shadow: 0 20px 80px #000c; }
+.t-pr .stamp { font: 900 220px/1 var(--sans); letter-spacing: .04em; color: var(--pass); border: 16px solid var(--pass); border-radius: 28px; padding: 10px 50px; transform: rotate(-12deg); background: #000; box-shadow: 0 20px 80px #000c; }
 .t-pr .stamp-wrap:not(.slidev-vclick-hidden) .stamp { animation: stamp .35s cubic-bezier(.2, 1.4, .4, 1) both; }
 @keyframes stamp { from { transform: rotate(-12deg) scale(2.4); opacity: 0; } to { transform: rotate(-12deg) scale(1); opacity: 1; } }
