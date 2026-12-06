@@ -76,14 +76,14 @@ Step through slowly and let the numbers land. Last click: the LGTM stamp, deadpa
 
 ---
 layout: statement
-title: "Nobody checked the dog"
+title: "The dog looked fine, it was still The Thing"
 ---
 
-<div class="big">Nobody checked the dog.<br>Nobody looked at the code.</div>
-<div v-click class="big ask">With <span class="green">97%</span> coverage,<br>we should be fine, <em>right?</em></div>
+<div class="big">The dog looked fine, it was still The Thing</div>
+<div v-click class="big ask">Nobody looked at the code,<br>we merely trusted the <span class="green">97% coverage</span></div>
 
 <!--
-Pause on the first line. The question is rhetorical: let the room answer it.
+Pause on the first line before the click.
 -->
 
 ---
