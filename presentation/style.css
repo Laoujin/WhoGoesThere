@@ -64,16 +64,19 @@ a { color: var(--ice); }
 .title-wrap .subtitle b { color: var(--ice); }
 .footer { position: absolute; left: 96px; bottom: 40px; color: var(--muted); font-size: 22px; z-index: 2; }
 
-/* zoom */
-.t-zoom { padding: 0; }
-.zoom-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; transition: transform 2.6s cubic-bezier(.45, 0, .2, 1), filter 1.2s; }
-.t-zoom.zoomed .zoom-photo { transform: scale(3.4); }
-.t-zoom.revealed .zoom-photo { filter: saturate(.3) contrast(1.15) brightness(.8); }
+/* title: zoom on the dog */
+.title-photo img { transition: transform 2.6s cubic-bezier(.45, 0, .2, 1), filter 1.2s; }
+.title-photo::after, .title-wrap { transition: opacity .6s; }
+.t-title.zoomed .title-photo img { transform: scale(3.4); }
+.t-title.zoomed .title-photo::after, .t-title.zoomed .title-wrap { opacity: 0; }
+.t-title.revealed .title-photo img { filter: saturate(.3) contrast(1.15) brightness(.8); }
 .zoom-tint { position: absolute; inset: 0; background: radial-gradient(circle at 50% 55%, transparent 20%, rgba(229, 72, 77, .35) 100%); opacity: 0; transition: opacity 1.2s; }
-.t-zoom.revealed .zoom-tint { opacity: 1; }
-.zoom-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(7, 11, 18, .9) 0%, rgba(7, 11, 18, .4) 40%, transparent 65%); opacity: 0; transition: opacity 1s; }
-.t-zoom.zoomed .zoom-shade { opacity: 1; }
+.t-title.revealed .zoom-tint { opacity: 1; }
+.zoom-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(7, 11, 18, .9) 0%, rgba(7, 11, 18, .4) 40%, transparent 65%); opacity: 0; transition: opacity 1s 1.6s; }
+.t-title.zoomed .zoom-shade { opacity: 1; }
 .zoom-cap { position: absolute; left: 96px; bottom: 110px; }
+/* line 1 waits for the zoom to finish; hiding stays instant so stepping back is clean */
+.zoom-cap .l1:not(.slidev-vclick-hidden) { transition-delay: 2.4s; }
 .zoom-cap .l1 { font-size: 88px; font-weight: 800; line-height: 1; letter-spacing: -.02em; text-shadow: 0 4px 30px #000c; }
 .zoom-cap .l2 { font-size: 132px; font-weight: 900; line-height: 1; letter-spacing: -.03em; color: var(--blood); text-shadow: 0 4px 40px #000d; margin-top: 18px; }
 

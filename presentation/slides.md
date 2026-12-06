@@ -21,16 +21,6 @@ layout: title
 image: dog-arrives-sign.jpg
 heading: "Who Goes<br><em>There?</em>"
 subtitle: "Mutation Testing <b>×</b> The Thing"
----
-
-<!--
-[0:00 – 0:20] Don't introduce the topic yet. Let the snow fall for a beat, then go straight into the cold open.
--->
-
----
-layout: zoom
-title: "That's not a good boy"
-image: dog-arrives-sign.jpg
 focus: "888px 585px"
 ---
 
@@ -38,7 +28,7 @@ focus: "888px 585px"
 <div v-click class="l2">It's The Thing.</div>
 
 <!--
-Zoom in on the dog from the title photo. First line deadpan; second line lands with the red.
+[0:00 – 0:20] Don't introduce the topic yet. Let the snow fall for a beat, then click: the title fades and we zoom in on the dog. First line deadpan; second line lands with the red.
 -->
 
 ---

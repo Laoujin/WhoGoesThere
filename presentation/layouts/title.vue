@@ -3,9 +3,11 @@ const base = import.meta.env.BASE_URL
 </script>
 
 <template>
-  <div class="slidev-layout slide t-title snow">
+  <div class="slidev-layout slide t-title snow" :class="{ zoomed: $frontmatter.focus && $clicks >= 1, revealed: $frontmatter.focus && $clicks >= 2 }">
     <div v-if="$frontmatter.image" class="title-photo">
-      <img :src="base + $frontmatter.image" alt="">
+      <img :src="base + $frontmatter.image" :style="{ transformOrigin: $frontmatter.focus }" alt="">
+      <div class="zoom-tint" />
+      <div class="zoom-shade" />
     </div>
     <div v-else class="title-art">
       <Art name="stars" :w="1000" :h="300" par="none" class="stars" />
@@ -19,6 +21,6 @@ const base = import.meta.env.BASE_URL
       <div class="subtitle" v-html="$frontmatter.subtitle || ''" />
     </div>
     <div v-if="$frontmatter.footer" class="footer" v-html="$frontmatter.footer" />
-    <slot />
+    <div class="zoom-cap"><slot /></div>
   </div>
 </template>
