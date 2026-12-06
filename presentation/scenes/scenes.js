@@ -1,34 +1,6 @@
 import { scene } from './engine.js'
 
 
-scene('dog', {
-  legend: [['human', 'looks fine'], ['thing', 'is not fine']],
-  init: h => {
-    h.art('stars', { art: 'stars', x: 0, y: 0, w: 1000, h: 300 });
-    h.art('ground', { art: 'snowfield', x: 0, y: 440, w: 1000, h: 200 });
-    h.art('outpost', { art: 'outpost', x: 600, y: 215, w: 380, h: 247 });
-  },
-  steps: [
-    { t: '<b>1982.</b> A research station in the Antarctic. Deep winter. Nobody comes or goes.' },
-    { t: 'A dog comes running across the ice. From the other camp.', do: h => {
-      h.art('dog', { art: 'dog', x: 30, y: 380, w: 180, h: 126 });
-    } },
-    { t: 'They take it in. It looks like a dog. It acts like a dog. It passes every check you can do <b>by looking</b>.', do: h => {
-      h.set('dog', { x: 380 });
-      h.text('chk', { x: 470, y: 345, label: '✓ looks like a dog', size: 24, cls: 'ok', anchor: 'middle' });
-    } },
-    { t: 'It isn’t a dog. A perfect copy, with <em>one thing different</em>. Looking at it tells you nothing.', do: h => {
-      h.del('dog');
-      h.art('thing', { art: 'dogthing', x: 380, y: 380, w: 180, h: 126, spawn: 'dog' });
-      h.set('chk', { label: '✓ looks like a dog …?', cls: 'warn' });
-    } },
-    { t: 'So: <b>is this PR the dog?</b><small>Keep in mind: the same agent wrote the code <i>and</i> the 350 tests.</small>', do: h => {
-      h.add('pr', { x: 40, y: 50, w: 480, h: 70, label: '+16,042 · 350 tests · 100% · LGTM', cls: 'pass' });
-      h.ref('pr', 'thing', { cls: 'hot', label: 'same thing?', c: [-200, 0], lx: -20 });
-    } },
-  ],
-});
-
 scene('room', {
   lang: 'cs', codeTitle: 'Agent-written · C#',
   code: 'public decimal Total(Cart cart)\n{\n    var sum = cart.Sum(l => l.Price * l.Qty);\n    if (sum > 100)\n        sum -= Discount(sum);\n    if (cart.Coupon != null)\n        sum -= cart.Coupon.Amount;\n    return Math.Round(sum, 2);\n}\n\n[Fact]\npublic void Total_works()\n{\n    var cart = TestData.BigCartWithCoupon();\n    var total = sut.Total(cart);\n    Assert.NotNull(total);\n}',

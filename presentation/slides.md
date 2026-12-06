@@ -75,22 +75,6 @@ Step through slowly and let the numbers land. Last click: the LGTM stamp, deadpa
 -->
 
 ---
-layout: viz
-kicker: "who goes there?"
-heading: "The dog from the other camp"
-title: "The dog from the other camp"
-scene: dog
-clicks: 4
----
-
-<!--
-[1:20 – 2:10] Tell the dog in two sentences: "1982. An Antarctic research station takes in a dog that isn't a dog."
-The story goes back to "Who Goes There?" (John W. Campbell, 1938); the dog is from the 1982 film. No need to explain the plot further.
-Key idea: the copy is perfect, so looking at it tells you nothing. You have to provoke a reaction.
-End on the question: is this PR the dog? The setup: the same agent wrote the code and the 350 tests.
--->
-
----
 layout: statement
 title: "The pyramid tells you what your tests cost . Mutation testin"
 ---
