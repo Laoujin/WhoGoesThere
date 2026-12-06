@@ -252,3 +252,24 @@ svg.stage { width: 100%; height: 100%; display: block; font-family: var(--sans);
 .title-art .ground, .title-art .stars { overflow: visible; }
 .dog-fur, .dog-leg { stroke: #3a4660; stroke-width: 1.5; }
 svg, pre, code { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+
+/* PR slide */
+.t-pr .pr-slide { position: absolute; inset: 0; }
+.t-pr .ask { position: absolute; left: 0; right: 0; top: 380px; margin: 0; text-align: center; font: 800 76px var(--sans); letter-spacing: -.02em; transition: top .5s ease, font-size .5s ease; }
+.t-pr .opened .ask { top: 50px; font-size: 48px; }
+.t-pr .pr-card { position: absolute; left: 160px; top: 160px; width: 1280px; background: var(--panel); border: 2px solid var(--line); border-radius: 18px; padding: 44px 56px; }
+.t-pr .pr-num { font: 500 22px var(--mono); color: var(--muted); }
+.t-pr .pr-pill { display: inline-block; font: 700 18px var(--mono); padding: 6px 16px; border-radius: 999px; background: #123a2a; color: var(--pass); vertical-align: middle; }
+.t-pr h1 { font: 800 52px var(--sans); margin: 8px 0 6px; letter-spacing: -.02em; }
+.t-pr .pr-branch { font: 500 22px var(--mono); color: var(--ice); }
+.t-pr .pr-stats { display: flex; gap: 24px; margin-top: 28px; }
+.t-pr .pr-stats.row1 { margin-top: 40px; }
+.t-pr .pr-stat { flex: 1; border: 2px solid var(--line); border-radius: 14px; padding: 26px 30px; }
+.t-pr .v { font: 900 80px var(--sans); line-height: 1; }
+.t-pr .k { font: 600 20px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .1em; margin-top: 14px; }
+.t-pr .green { color: var(--pass); }
+.t-pr .pr-stats.row2 { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: fit-content; margin: 28px auto 0; }
+.t-pr .stamp-wrap { position: absolute; left: 0; right: 0; top: 330px; display: flex; justify-content: center; pointer-events: none; }
+.t-pr .stamp { font: 900 220px/1 var(--sans); letter-spacing: .04em; color: var(--pass); border: 16px solid var(--pass); border-radius: 28px; padding: 10px 50px; transform: rotate(-12deg); background: #07120ccc; box-shadow: 0 20px 80px #000c; }
+.t-pr .stamp-wrap:not(.slidev-vclick-hidden) .stamp { animation: stamp .35s cubic-bezier(.2, 1.4, .4, 1) both; }
+@keyframes stamp { from { transform: rotate(-12deg) scale(2.4); opacity: 0; } to { transform: rotate(-12deg) scale(1); opacity: 1; } }

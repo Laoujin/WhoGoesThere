@@ -1,38 +1,6 @@
 import { scene } from './engine.js'
 
 
-scene('pr', {
-  init: h => {
-    h.region('pr', { x: 30, y: 30, w: 940, h: 580, label: 'Pull request #4127', sub: 'agent/rewrite-checkout → main', cls: 'pr' });
-  },
-  steps: [
-    { t: 'A pull request lands. The author: <b>an agent</b>.', do: h => {
-      h.text('title', { x: 60, y: 110, label: 'feat: rewrite checkout pricing', size: 34 });
-      h.text('by', { x: 60, y: 146, label: 'opened 4 minutes ago · 212 files changed', size: 18, cls: 'muted' });
-    } },
-    { t: 'It is big.', do: h => {
-      h.add('s1', { x: 60, y: 180, w: 280, h: 110, label: '+16,042', sub: 'lines added', cls: 'stat add' });
-      h.add('s2', { x: 360, y: 180, w: 280, h: 110, label: '−1,203', sub: 'lines removed', cls: 'stat del' });
-    } },
-    { t: 'But it came with <b>350 new tests</b>. Coverage: <i>100%</i>.', do: h => {
-      h.add('s3', { x: 660, y: 180, w: 280, h: 110, label: '350', sub: 'new tests', cls: 'stat' });
-      h.add('cov', { x: 60, y: 315, w: 880, h: 54, label: 'line coverage 100%', cls: 'pass' });
-    } },
-    { t: 'Every check is green.', do: h => {
-      h.add('c1', { x: 60, y: 392, w: 280, h: 54, label: '✓ build', cls: 'pass' });
-      h.add('c2', { x: 360, y: 392, w: 280, h: 54, label: '✓ tests 350 / 350', cls: 'pass' });
-      h.add('c3', { x: 660, y: 392, w: 280, h: 54, label: '✓ lint', cls: 'pass' });
-    } },
-    { t: 'The reviewer: “LGTM.”', do: h => {
-      h.add('lgtm', { x: 60, y: 475, w: 540, h: 90, label: '“LGTM, ship it.”', sub: 'reviewed in 40 seconds', cls: 'comment' });
-    } },
-    { t: '<b>Merge?</b><small>…as if PRs are still a thing.</small>', do: h => {
-      h.add('merge', { x: 640, y: 490, w: 300, h: 64, label: 'Merge pull request', cls: 'btn' });
-      h.ptr('p', { x: 790, y: 482, label: 'merge?' });
-    } },
-  ],
-});
-
 scene('dog', {
   legend: [['human', 'looks fine'], ['thing', 'is not fine']],
   init: h => {

@@ -45,19 +45,33 @@ Let the photo sit for a beat before the click.
 -->
 
 ---
-layout: viz
-kicker: "cold open"
-heading: "A pull request lands"
-title: "A pull request lands"
-scene: pr
-clicks: 5
+cls: t-pr
+title: "So… How does The Thing get in?"
 ---
 
+<div class="pr-slide" :class="{ opened: $clicks > 0 }">
+  <h2 class="ask">So… How does The Thing get in?</h2>
+  <div v-click class="pr-card">
+    <div class="pr-num">#4127 · <span class="pr-pill">Open</span></div>
+    <h1>feat: mail composer</h1>
+    <div class="pr-branch">agent/mail-composer → main</div>
+    <div v-click class="pr-stats row1">
+      <div class="pr-stat"><div class="v green">+1,097</div><div class="k">lines of code</div></div>
+      <div class="pr-stat"><div class="v green">+1,386</div><div class="k">lines of tests</div></div>
+      <div class="pr-stat"><div class="v">87</div><div class="k">new tests</div></div>
+    </div>
+    <div class="pr-stats row2">
+      <div v-click class="pr-stat"><div class="v green">97%</div><div class="k">coverage</div></div>
+      <div v-click class="pr-stat"><div class="v green">✓ all</div><div class="k">checks green</div></div>
+    </div>
+  </div>
+  <div v-click class="stamp-wrap"><div class="stamp">LGTM</div></div>
+</div>
+
 <!--
-[0:20 – 1:20] Step through slowly and let the numbers land.
-+16k lines, 350 tests, 100% coverage, all green, LGTM after 40 seconds.
-Last step, deadpan: "Merge? …as if PRs are still a thing." (laugh line; pause for it).
-Don't answer the question yet.
+[0:20 – 1:20] Ask the question, pause, then click: the PR is how it gets in.
+Real numbers: the BackOffice mail composer, 14 agent commits (e1cf624a^..67b493bc). More test code than code.
+Step through slowly and let the numbers land. Last click: the LGTM stamp, deadpan. Don't answer the question yet; the 70.7% mutation score is saved for later.
 -->
 
 ---
