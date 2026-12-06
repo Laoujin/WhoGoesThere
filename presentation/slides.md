@@ -32,6 +32,19 @@ focus: "888px 585px"
 -->
 
 ---
+layout: photo
+title: "So they let it in"
+image: dog-let-in.jpg
+---
+
+<div class="l1">It looks like a dog. It acts like a dog.</div>
+<div v-click class="l2">So they let it in.</div>
+
+<!--
+Let the photo sit for a beat before the click.
+-->
+
+---
 layout: viz
 kicker: "cold open"
 heading: "A pull request lands"

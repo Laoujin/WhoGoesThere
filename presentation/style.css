@@ -80,6 +80,14 @@ a { color: var(--ice); }
 .zoom-cap .l1 { font-size: 88px; font-weight: 800; line-height: 1; letter-spacing: -.02em; text-shadow: 0 4px 30px #000c; }
 .zoom-cap .l2 { font-size: 132px; font-weight: 900; line-height: 1; letter-spacing: -.03em; color: var(--blood); text-shadow: 0 4px 40px #000d; margin-top: 18px; }
 
+/* photo */
+.t-photo { padding: 0; }
+.photo-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.t-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(7, 11, 18, .92) 0%, rgba(7, 11, 18, .5) 35%, transparent 60%); }
+.photo-cap { position: absolute; left: 96px; bottom: 90px; z-index: 1; }
+.photo-cap .l1 { font-size: 64px; font-weight: 800; line-height: 1.1; letter-spacing: -.02em; text-shadow: 0 4px 30px #000c; }
+.photo-cap .l2 { font-size: 96px; font-weight: 900; line-height: 1; letter-spacing: -.03em; color: var(--ice); text-shadow: 0 4px 40px #000d; margin-top: 22px; }
+
 /* section */
 .section-wrap { margin: auto 0; position: relative; z-index: 1; }
 .section-wrap .num { font: 800 220px/1 var(--sans); color: transparent; -webkit-text-stroke: 2px var(--line); }
